@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Large model checkpoints & embeddings (GitHub 100MB limit)
+saved_emotion_model/
+distilbert_emotion_out/
+glove.6B.50d.txt
+glove.6B.zip
+*.pt
+*.safetensors
+*.bin   
